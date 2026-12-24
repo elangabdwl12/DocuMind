@@ -1,0 +1,209 @@
+@import 'tailwindcss';
+@import '@fontsource-variable/plus-jakarta-sans';
+@import '@fontsource-variable/source-serif-4';
+
+/* Mode gelap aktif jika elemen <html> punya class "dark". */
+@custom-variant dark (&:where(.dark, .dark *));
+
+/*
+ * Design token DocuMind (aksen plum, kuning stabilo khusus kutipan dokumen).
+ * Nilai inti: --accent, --soft, --text, --muted, --bg, --warn, --mark.
+ * Token semantik (primary, foreground, dst.) diturunkan dari nilai inti,
+ * sehingga mode gelap cukup mengganti nilai inti.
+ */
+:root,
+.theme-light {
+  --accent: #7a2e7e;
+  --soft: #f7e9f7;
+  --text: #1b161d;
+  --muted: #625a66;
+  --bg: #f7f6f8;
+  --warn: #b3261e;
+  --mark: #ffe14d;
+
+  --background: var(--bg);
+  --foreground: var(--text);
+  --card: #ffffff;
+  --surface: #efedf1;
+  --muted-foreground: var(--muted);
+  --border: #e3dfe6;
+  --primary: var(--accent);
+  --primary-hover: #5e2062;
+  --primary-foreground: #ffffff;
+  --primary-soft: var(--soft);
+  --danger: var(--warn);
+  --danger-soft: #fdeae8;
+  --success: #0b6e4f;
+  --success-soft: #ddf3ea;
+  --ring: var(--accent);
+  --shadow-card: 0 1px 2px rgb(27 22 29 / 0.04), 0 10px 26px -16px rgb(27 22 29 / 0.18);
+  --shadow-lift: 0 2px 4px rgb(27 22 29 / 0.05), 0 18px 40px -18px rgb(27 22 29 / 0.3);
+}
+
+.dark {
+  --accent: #e9a8ec;
+  --soft: #44254a;
+  --text: #f2eef4;
+  --muted: #b0a7b5;
+  --bg: #120f14;
+  --warn: #ff9a92;
+
+  --card: #1c181f;
+  --surface: #282330;
+  --border: #352e3b;
+  --primary-hover: #f3c6f5;
+  --primary-foreground: #2a0f2c;
+  --danger-soft: #40191a;
+  --success: #6fddb5;
+  --success-soft: #12372b;
+  --shadow-card: 0 1px 2px rgb(0 0 0 / 0.3), 0 8px 24px -12px rgb(0 0 0 / 0.5);
+  --shadow-lift: 0 2px 4px rgb(0 0 0 / 0.3), 0 18px 40px -18px rgb(0 0 0 / 0.7);
+}
+
+/* Daftarkan variable sebagai warna Tailwind: bg-primary, text-muted-foreground, dst. */
+@theme inline {
+  --font-sans: 'Plus Jakarta Sans Variable', ui-sans-serif, system-ui, sans-serif;
+  --font-serif: 'Source Serif 4 Variable', Georgia, serif;
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-muted: var(--surface);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-border: var(--border);
+  --color-primary: var(--primary);
+  --color-primary-hover: var(--primary-hover);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary-soft: var(--primary-soft);
+  --color-danger: var(--danger);
+  --color-danger-soft: var(--danger-soft);
+  --color-success: var(--success);
+  --color-success-soft: var(--success-soft);
+  --color-mark: var(--mark);
+  --color-ring: var(--ring);
+  --shadow-card: var(--shadow-card);
+  --shadow-lift: var(--shadow-lift);
+}
+
+@layer base {
+  * {
+    border-color: var(--border);
+    scrollbar-width: thin;
+    scrollbar-color: color-mix(in srgb, var(--muted-foreground) 35%, transparent) transparent;
+  }
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+  }
+  ::selection {
+    background: var(--soft);
+    color: var(--text);
+  }
+}
+
+/* Lenis (smooth scroll), pengaturan yang direkomendasikan dokumentasinya. */
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+.lenis:not(.lenis-autoToggle).lenis-stopped {
+  overflow: clip;
+}
+.lenis [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+
+/* Gerakan pelan cahaya radial gradient (komponen Glow). */
+@keyframes glow-drift {
+  from {
+    transform: translate(-7%, -5%) scale(0.95);
+  }
+  to {
+    transform: translate(7%, 6%) scale(1.12);
+  }
+}
+/* Animasi dropdown & dialog (Radix menandai keadaan dengan data-state). */
+@keyframes overlay-in {
+  from {
+    opacity: 0;
+  }
+}
+@keyframes pop-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px) scale(0.97);
+  }
+}
+@keyframes menu-in {
+  from {
+    opacity: 0;
+    transform: translateY(-4px) scale(0.98);
+  }
+}
+.anim-overlay[data-state='open'] {
+  animation: overlay-in 0.2s ease-out;
+}
+.anim-pop[data-state='open'] {
+  animation: pop-in 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.anim-menu[data-state='open'] {
+  animation: menu-in 0.18s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Bilah kemajuan yang belum diketahui persennya. */
+@keyframes progress-slide {
+  from {
+    transform: translateX(-100%);
+  }
+  to {
+    transform: translateX(250%);
+  }
+}
+.dm-progress {
+  animation: progress-slide 1.3s ease-in-out infinite;
+}
+
+/* Skeleton dengan kilau bergerak. */
+@keyframes shimmer {
+  to {
+    background-position: -200% 0;
+  }
+}
+.dm-shimmer {
+  background-image: linear-gradient(
+    90deg,
+    transparent 0%,
+    color-mix(in srgb, var(--card) 70%, transparent) 50%,
+    transparent 100%
+  );
+  background-size: 200% 100%;
+  background-repeat: no-repeat;
+  animation: shimmer 1.4s ease-in-out infinite;
+}
+
+.dark input,
+.dark select,
+.dark textarea {
+  color-scheme: dark;
+}
+
+/* Fokus keyboard yang jelas di semua elemen interaktif. */
+:where(a, button, [role='tab']):focus-visible {
+  outline: 2px solid var(--ring);
+  outline-offset: 2px;
+}
+
+/* Hormati pengguna yang mematikan animasi di sistem operasinya. */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Panah untuk <select> bergaya. */
+.dm-select {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%23879695' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 0.6rem center;
+}

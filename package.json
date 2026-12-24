@@ -1,0 +1,13 @@
+{
+  "name": "documind",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "vercel-install": "npm ci --prefix backend --include=dev && npm ci --prefix frontend --include=dev",
+    "vercel-build": "npm run vercel-build --prefix backend && npm run build --prefix frontend"
+  }
+}

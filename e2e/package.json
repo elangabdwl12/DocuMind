@@ -1,0 +1,21 @@
+{
+  "name": "documind-e2e",
+  "private": true,
+  "description": "Test end-to-end DocuMind dengan Playwright",
+  "type": "module",
+  "scripts": {
+    "test": "playwright test",
+    "test:demo": "playwright test -c demo/playwright.config.ts",
+    "test:ui": "playwright test --ui",
+    "report": "playwright show-report",
+    "typecheck": "tsc --noEmit -p ."
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^26.6.12",
+    "@types/pg": "^8.23.1",
+    "dotenv": "^18.0.10",
+    "pg": "^8.23.1",
+    "typescript": "^6.0.3"
+  }
+}

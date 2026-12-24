@@ -1,0 +1,754 @@
+{
+  "business-insurance-policy": {
+    "pageCount": 4,
+    "chunks": [
+      {
+        "page": 1,
+        "text": "What is insured\nThis policy is issued by Northgate Insurance to Harbor Studio. The policy number is NG-440-7182.\nThe policy covers office contents and public liability at 14 Quay Street, second floor.",
+        "rects": [
+          [0.1214, 0.0986, 0.2373, 0.0169],
+          [0.1213, 0.1438, 0.7503, 0.0133],
+          [0.1217, 0.1646, 0.1362, 0.0102],
+          [0.1213, 0.1983, 0.7145, 0.0135],
+          [0.1217, 0.2191, 0.0482, 0.0103]
+        ]
+      },
+      {
+        "page": 1,
+        "text": "The policy runs from 1 March 2026 to 28 February 2027. It renews each year unless either party cancels it one month before the end date.\nThe yearly premium is $1,860, paid in one amount.",
+        "rects": [
+          [0.1213, 0.2529, 0.7537, 0.0135],
+          [0.1219, 0.2737, 0.4898, 0.0135],
+          [0.1213, 0.3074, 0.4634, 0.0136]
+        ]
+      },
+      {
+        "page": 2,
+        "text": "Cover and limits\nOffice contents are insured up to $85,000. Laptops and cameras are also covered outside the office, up to $3,000 for each item.\nPublic liability is covered up to $1,000,000 for each event.",
+        "rects": [
+          [0.1225, 0.0986, 0.2475, 0.0169],
+          [0.1219, 0.1435, 0.7292, 0.0135],
+          [0.1219, 0.1643, 0.4067, 0.0135],
+          [0.1217, 0.1981, 0.522, 0.0137]
+        ]
+      },
+      {
+        "page": 2,
+        "text": "If the office cannot be used after insured damage, the policy pays for temporary space for up to 90 days.\nThe first $500 of each claim is paid by Harbor Studio.",
+        "rects": [
+          [0.1217, 0.2321, 0.7313, 0.0135],
+          [0.1219, 0.2529, 0.2105, 0.0135],
+          [0.1213, 0.2866, 0.4819, 0.0137]
+        ]
+      },
+      {
+        "page": 3,
+        "text": "What is not covered\nThe policy does not cover the building itself. This is insured by the landlord.\nDamage caused by slow leaks, poor maintenance, or normal wear is not covered.",
+        "rects": [
+          [0.1214, 0.0986, 0.3, 0.0169],
+          [0.1213, 0.1436, 0.6981, 0.0135],
+          [0.1217, 0.1776, 0.7388, 0.0134]
+        ]
+      },
+      {
+        "page": 3,
+        "text": "Theft is covered only if there are signs of forced entry.\nLoss of digital files and damage caused by a cyber attack are not covered.",
+        "rects": [
+          [0.1213, 0.2113, 0.4957, 0.0135],
+          [0.1217, 0.2452, 0.6677, 0.0135]
+        ]
+      },
+      {
+        "page": 4,
+        "text": "Claims\nDamage must be reported to the insurer within 7 days. Theft must also be reported to the police within 24 hours.\nTake photos before anything is moved or repaired, and keep damaged items until the insurer has answered.",
+        "rects": [
+          [0.1225, 0.0986, 0.1017, 0.0169],
+          [0.1217, 0.1436, 0.7561, 0.0135],
+          [0.1213, 0.1646, 0.2654, 0.0132],
+          [0.1213, 0.1983, 0.745, 0.0135],
+          [0.1213, 0.2192, 0.2362, 0.0102]
+        ]
+      },
+      {
+        "page": 4,
+        "text": "Northgate Insurance answers a complete claim within 15 working days.\nClaims are reported by email to claims@northgate.test or by phone on working days between 08:00 and 18:00.",
+        "rects": [
+          [0.1217, 0.2531, 0.6548, 0.0133],
+          [0.1219, 0.2869, 0.7236, 0.0134],
+          [0.1219, 0.3077, 0.2708, 0.0133]
+        ]
+      }
+    ]
+  },
+  "employee-handbook-2026": {
+    "pageCount": 10,
+    "chunks": [
+      {
+        "page": 1,
+        "text": "Welcome\nThis handbook explains how we work at Harbor Studio in 2026. It applies to everyone with an employment contract, full time or part time.\nHarbor Studio is a design agency with 24 people. We work for clients in retail, travel, and education.",
+        "rects": [
+          [0.1214, 0.0986, 0.1403, 0.0169],
+          [0.1213, 0.1438, 0.6904, 0.0132],
+          [0.1219, 0.1644, 0.5697, 0.0135],
+          [0.1217, 0.1983, 0.7094, 0.0135],
+          [0.1213, 0.2192, 0.1994, 0.0125]
+        ]
+      },
+      {
+        "page": 1,
+        "text": "If this handbook and your contract say different things, your contract comes first. Questions go to Dewi Lestari, who looks after people and operations.\nWe review the handbook every January. Changes during the year are sent by email and take effect 30 days later.",
+        "rects": [
+          [0.1217, 0.2529, 0.7486, 0.0135],
+          [0.1219, 0.2737, 0.6255, 0.0134],
+          [0.1212, 0.3077, 0.7572, 0.0133],
+          [0.1219, 0.3283, 0.2579, 0.0135]
+        ]
+      },
+      {
+        "page": 2,
+        "text": "Working hours\nA full-time week is 40 hours, Monday to Friday. You choose your own start time between 07:30 and 10:00.\nEveryone is available between 10:00 and 15:00. Meetings with colleagues are planned inside these hours.",
+        "rects": [
+          [0.1214, 0.0986, 0.2269, 0.0219],
+          [0.1212, 0.1436, 0.7278, 0.0135],
+          [0.1216, 0.1646, 0.2239, 0.0102],
+          [0.1217, 0.1984, 0.696, 0.0134],
+          [0.1217, 0.2192, 0.2518, 0.0132]
+        ]
+      },
+      {
+        "page": 2,
+        "text": "Take a break of at least 45 minutes for lunch. The break is not counted as working time.\nOvertime needs approval from your team lead before it happens. Approved overtime is returned as time off, hour for hour, within the next two months.",
+        "rects": [
+          [0.1213, 0.2529, 0.7465, 0.0134],
+          [0.1213, 0.2739, 0.046, 0.0101],
+          [0.1219, 0.3075, 0.6898, 0.0135],
+          [0.1219, 0.3283, 0.6935, 0.0127]
+        ]
+      },
+      {
+        "page": 3,
+        "text": "Working from home\nYou may work from home up to three days a week. Tuesday is the shared office day for all teams.\nWorking from another country is possible for up to 20 working days a year. Ask at least four weeks ahead, because tax and insurance need to be checked.",
+        "rects": [
+          [0.1214, 0.0984, 0.3079, 0.0221],
+          [0.1213, 0.1436, 0.7247, 0.0135],
+          [0.1219, 0.1644, 0.1561, 0.0135],
+          [0.1212, 0.1983, 0.7494, 0.0135],
+          [0.1216, 0.2191, 0.6456, 0.0126]
+        ]
+      },
+      {
+        "page": 3,
+        "text": "We pay a one-time budget of $400 for a home desk, chair, or screen. Keep the receipt and send it with your monthly expenses.\nUse the company network connection when you open client files outside the office.",
+        "rects": [
+          [0.1212, 0.2528, 0.7014, 0.0136],
+          [0.1217, 0.2738, 0.4406, 0.0134],
+          [0.1216, 0.3075, 0.6996, 0.0135],
+          [0.1219, 0.3283, 0.0555, 0.0104]
+        ]
+      },
+      {
+        "page": 4,
+        "text": "Leave\nEvery employee has 14 days of paid leave each calendar year. Public holidays are added to this.\nUp to 5 unused days carry over to the next year and must be used by 31 March.",
+        "rects": [
+          [0.1222, 0.1001, 0.0869, 0.0154],
+          [0.1217, 0.1436, 0.7424, 0.0135],
+          [0.1219, 0.1646, 0.1216, 0.0102],
+          [0.1216, 0.1984, 0.7174, 0.0134]
+        ]
+      },
+      {
+        "page": 4,
+        "text": "Ask for leave in the calendar at least two weeks ahead. For more than five days in a row, ask six weeks ahead.\nPeople who start during the year receive leave in proportion to the months they work.",
+        "rects": [
+          [0.1212, 0.2321, 0.7577, 0.0135],
+          [0.1217, 0.2531, 0.2337, 0.0125],
+          [0.1217, 0.2869, 0.73, 0.0134],
+          [0.1212, 0.3077, 0.0517, 0.0102]
+        ]
+      },
+      {
+        "page": 5,
+        "text": "Sick leave and family leave\nIf you are sick, tell your team lead before 10:00 on the first day. From the fourth day, send a note from a doctor.\nSick days are paid in full for up to 30 working days a year.",
+        "rects": [
+          [0.1222, 0.0984, 0.4082, 0.0223],
+          [0.1217, 0.1436, 0.7275, 0.0135],
+          [0.1219, 0.1644, 0.2812, 0.0135],
+          [0.1217, 0.1983, 0.526, 0.0135]
+        ]
+      },
+      {
+        "page": 5,
+        "text": "A parent of a new child has 16 weeks of paid leave, to be taken within the first year. This also applies to adoption.\nYou have three days of paid leave after the death of a close family member.",
+        "rects": [
+          [0.1212, 0.2321, 0.7563, 0.0135],
+          [0.1213, 0.2531, 0.2662, 0.0132],
+          [0.1213, 0.2868, 0.6866, 0.0135]
+        ]
+      },
+      {
+        "page": 6,
+        "text": "Pay and expenses\nSalaries are paid on the 25th of each month. If that is a weekend, payment is made on the Friday before.\nSalaries are reviewed once a year in April.",
+        "rects": [
+          [0.1222, 0.0986, 0.2649, 0.0221],
+          [0.1217, 0.1436, 0.7496, 0.0135],
+          [0.1219, 0.1644, 0.1906, 0.0135],
+          [0.1217, 0.1984, 0.384, 0.0134]
+        ]
+      },
+      {
+        "page": 6,
+        "text": "Send expenses before the last working day of the month. Expenses above $150 need approval first.\nFor work trips we pay the actual cost of travel and up to $45 a day for meals. Book trains and flights through the travel account.",
+        "rects": [
+          [0.1217, 0.232, 0.7128, 0.0136],
+          [0.1217, 0.2529, 0.1783, 0.0134],
+          [0.1217, 0.2866, 0.7452, 0.0137],
+          [0.1213, 0.3075, 0.4105, 0.0134]
+        ]
+      },
+      {
+        "page": 7,
+        "text": "Learning\nEach employee has $900 a year for courses, books, and conferences. The budget does not carry over.\nYou may use five working days a year for learning.\nIf a course costs more than $2,000 and you leave within 12 months of finishing it, you repay half of the cost.",
+        "rects": [
+          [0.1222, 0.0987, 0.1357, 0.0218],
+          [0.1217, 0.1435, 0.7286, 0.0136],
+          [0.1219, 0.1646, 0.1809, 0.0133],
+          [0.1213, 0.1983, 0.4641, 0.0135],
+          [0.1217, 0.232, 0.7364, 0.0136],
+          [0.121, 0.2529, 0.2361, 0.0135]
+        ]
+      },
+      {
+        "page": 8,
+        "text": "Equipment and security\nYou receive a laptop and may choose a second screen. Laptops are replaced every four years.\nLock your screen when you leave your desk. Use the password manager and turn on two-step sign-in for every account.",
+        "rects": [
+          [0.1222, 0.0986, 0.364, 0.0221],
+          [0.1213, 0.1438, 0.7479, 0.0133],
+          [0.1217, 0.1644, 0.0973, 0.0135],
+          [0.1217, 0.1984, 0.7422, 0.0134],
+          [0.1219, 0.2191, 0.3443, 0.0135]
+        ]
+      },
+      {
+        "page": 8,
+        "text": "Report a lost laptop or phone within two hours, at any time of day, to the security number on the back of your access card.\nDo not put client documents into online tools that the company has not approved.",
+        "rects": [
+          [0.1217, 0.2529, 0.7442, 0.0135],
+          [0.1217, 0.2737, 0.3686, 0.0135],
+          [0.1217, 0.3077, 0.7479, 0.0133]
+        ]
+      },
+      {
+        "page": 9,
+        "text": "Conduct\nTreat colleagues, clients, and visitors with respect. Harassment and discrimination are not accepted in any form.\nGifts from clients or suppliers worth more than $50 must be reported to your team lead.",
+        "rects": [
+          [0.1225, 0.0986, 0.1259, 0.0169],
+          [0.1213, 0.1438, 0.6191, 0.0132],
+          [0.1219, 0.1644, 0.4084, 0.0135],
+          [0.1219, 0.1981, 0.7524, 0.0137],
+          [0.1216, 0.2192, 0.0426, 0.0102]
+        ]
+      },
+      {
+        "page": 9,
+        "text": "You can report a concern to Dewi Lestari or, without giving your name, through the form on the intranet. Nobody is punished for an honest report.\nA side job is allowed if it does not compete with Harbor Studio. Tell your team lead before you start.",
+        "rects": [
+          [0.1213, 0.2531, 0.7317, 0.0133],
+          [0.1213, 0.2737, 0.6076, 0.0135],
+          [0.1212, 0.3075, 0.7569, 0.0135],
+          [0.1216, 0.3283, 0.1492, 0.0135]
+        ]
+      },
+      {
+        "page": 10,
+        "text": "Leaving the company\nAn employee who resigns gives one month’s written notice. During the first three months of employment the notice period is one week.\nEquipment is returned on the last working day.",
+        "rects": [
+          [0.1222, 0.0986, 0.3256, 0.0221],
+          [0.1212, 0.1436, 0.7451, 0.0135],
+          [0.1217, 0.1644, 0.4914, 0.0135],
+          [0.1217, 0.1984, 0.4318, 0.0134]
+        ]
+      },
+      {
+        "page": 10,
+        "text": "Unused leave is paid out with the last salary, up to 10 days.\nWe plan a conversation in your last week to learn what we can do better. It is voluntary.",
+        "rects": [
+          [0.1216, 0.2323, 0.5355, 0.0133],
+          [0.1212, 0.2661, 0.7024, 0.0134],
+          [0.1212, 0.2869, 0.0949, 0.0134]
+        ]
+      }
+    ]
+  },
+  "master-services-agreement": {
+    "pageCount": 7,
+    "chunks": [
+      {
+        "page": 1,
+        "text": "Scope\nThis agreement is made between Harbor Studio (the Agency) and Lantern Retail Group (the Client). It takes effect on 12 January 2026.\nIt sets the general terms for all design work that the Agency does for the Client. Each project is described in a separate work order.",
+        "rects": [
+          [0.1222, 0.0997, 0.0867, 0.0207],
+          [0.1213, 0.1436, 0.7326, 0.0135],
+          [0.1219, 0.1644, 0.4793, 0.0135],
+          [0.1217, 0.1983, 0.7219, 0.0135],
+          [0.1217, 0.2192, 0.4624, 0.0134]
+        ]
+      },
+      {
+        "page": 1,
+        "text": "If a work order and this agreement conflict, this agreement applies, unless the work order names the clause it changes.",
+        "rects": [
+          [0.1217, 0.2529, 0.7157, 0.0134],
+          [0.1212, 0.2738, 0.3672, 0.0133]
+        ]
+      },
+      {
+        "page": 2,
+        "text": "Work orders\nA work order states the result to be delivered, the schedule, and the price. It is binding once both parties have signed it.\nEach price includes two rounds of changes. Further changes are charged at $95 an hour.",
+        "rects": [
+          [0.1214, 0.0986, 0.1888, 0.0169],
+          [0.1212, 0.1438, 0.7142, 0.0132],
+          [0.1216, 0.1646, 0.3718, 0.0132],
+          [0.1217, 0.1981, 0.75, 0.0136],
+          [0.1216, 0.2192, 0.0482, 0.0102]
+        ]
+      },
+      {
+        "page": 2,
+        "text": "The Client names one contact person who can approve work. The Agency may rely on what that person approves.",
+        "rects": [
+          [0.1213, 0.2531, 0.7575, 0.0133],
+          [0.1219, 0.2738, 0.2766, 0.0132]
+        ]
+      },
+      {
+        "page": 3,
+        "text": "Delivery and acceptance\nThe Client has 10 working days to review delivered work. If the Client does not respond in that time, the work is accepted.\nIf the work does not match the work order, the Agency corrects it at no extra cost.",
+        "rects": [
+          [0.1222, 0.0986, 0.3704, 0.0221],
+          [0.1213, 0.1436, 0.7196, 0.0135],
+          [0.1217, 0.1646, 0.3891, 0.0132],
+          [0.1217, 0.1983, 0.7459, 0.0135]
+        ]
+      },
+      {
+        "page": 3,
+        "text": "Dates move by the same number of days that the Client is late with material or feedback.",
+        "rects": [
+          [0.1217, 0.2321, 0.7166, 0.0135],
+          [0.1217, 0.2529, 0.0871, 0.0104]
+        ]
+      },
+      {
+        "page": 4,
+        "text": "Payment\nThe Client pays each invoice within 30 days of the invoice date.\nFor projects above $10,000, the Agency invoices 40% at the start, 30% at the halfway point, and 30% on delivery.",
+        "rects": [
+          [0.1222, 0.1001, 0.1337, 0.0206],
+          [0.1213, 0.1436, 0.5771, 0.0135],
+          [0.1217, 0.1774, 0.6856, 0.0136],
+          [0.1216, 0.1983, 0.3288, 0.0135]
+        ]
+      },
+      {
+        "page": 4,
+        "text": "Late payments carry interest of 1% a month. The Agency may pause work when an invoice is more than 15 days late.\nTravel costs are charged only if the Client approved them in advance.",
+        "rects": [
+          [0.1217, 0.2321, 0.7568, 0.0135],
+          [0.1217, 0.2531, 0.3022, 0.0133],
+          [0.1213, 0.2868, 0.6349, 0.0135]
+        ]
+      },
+      {
+        "page": 5,
+        "text": "Ownership and confidentiality\nThe Client owns the final work once it has been paid in full. The Agency keeps the rights to sketches and ideas that were not chosen.",
+        "rects": [
+          [0.1225, 0.0984, 0.464, 0.0223],
+          [0.1213, 0.1436, 0.7483, 0.0135],
+          [0.1217, 0.1646, 0.4527, 0.0132]
+        ]
+      },
+      {
+        "page": 5,
+        "text": "The Agency may show the finished work in its portfolio three months after launch, unless the Client objects in writing.\nBoth parties keep each other’s confidential information secret during this agreement and for three years afterwards.",
+        "rects": [
+          [0.1213, 0.1983, 0.7562, 0.0135],
+          [0.1214, 0.2192, 0.3225, 0.0134],
+          [0.1217, 0.2529, 0.6726, 0.0134],
+          [0.1219, 0.2737, 0.3853, 0.0135]
+        ]
+      },
+      {
+        "page": 6,
+        "text": "Termination\nEither party may terminate this agreement by giving 30 days’ written notice.\nWork completed before the end date is paid in full.\nEither party may terminate at once if the other breaks an important term and does not repair this within 14 days of a written warning.",
+        "rects": [
+          [0.1216, 0.0987, 0.1899, 0.0168],
+          [0.1217, 0.1437, 0.6988, 0.0134],
+          [0.1212, 0.1775, 0.4638, 0.0133],
+          [0.1217, 0.2113, 0.7543, 0.0135],
+          [0.1217, 0.2321, 0.4644, 0.0135]
+        ]
+      },
+      {
+        "page": 6,
+        "text": "The clauses on payment, ownership, and confidentiality stay in force after the agreement ends.",
+        "rects": [
+          [0.1213, 0.266, 0.7154, 0.0135],
+          [0.1219, 0.2869, 0.1502, 0.0133]
+        ]
+      },
+      {
+        "page": 7,
+        "text": "Liability and law\nThe Agency’s total liability is limited to the amount the Client paid in the 12 months before the claim.\nNeither party is liable for lost profit or for delays caused by events outside its control.",
+        "rects": [
+          [0.1222, 0.0986, 0.2541, 0.0221],
+          [0.1213, 0.1437, 0.6896, 0.0134],
+          [0.1217, 0.1644, 0.2286, 0.0104],
+          [0.1217, 0.1983, 0.7056, 0.0135],
+          [0.1219, 0.2192, 0.0703, 0.0102]
+        ]
+      },
+      {
+        "page": 7,
+        "text": "Disagreements are first discussed by the directors of both parties. If they find no solution within 30 days, a mediator is appointed.\nSigned on 9 January 2026 by Raka Pratama for the Agency and Helen Marsh for the Client.",
+        "rects": [
+          [0.1217, 0.2529, 0.7358, 0.0135],
+          [0.1219, 0.2738, 0.4441, 0.0134],
+          [0.1217, 0.3075, 0.7541, 0.0135],
+          [0.1219, 0.3285, 0.0585, 0.0102]
+        ]
+      }
+    ]
+  },
+  "new-starter-guide": {
+    "pageCount": 4,
+    "chunks": [
+      {
+        "page": 1,
+        "text": "Before you start\nWelcome to Harbor Studio. This guide covers your first week, one step at a time.\nOne week before your first day you receive an email with your start time, your buddy’s name, and a form for your bank details.",
+        "rects": [
+          [0.1222, 0.0984, 0.24, 0.0223],
+          [0.1212, 0.1436, 0.7337, 0.0135],
+          [0.1219, 0.1775, 0.7185, 0.0135],
+          [0.1216, 0.1983, 0.4391, 0.0135]
+        ]
+      },
+      {
+        "page": 1,
+        "text": "Tell us which laptop you prefer and whether you need any changes to your workplace.",
+        "rects": [
+          [0.1213, 0.2321, 0.6861, 0.0135],
+          [0.1212, 0.2531, 0.1008, 0.0132]
+        ]
+      },
+      {
+        "page": 2,
+        "text": "Your first day\nCollect your laptop and set up your accounts with your buddy. Reception is on the second floor, and your buddy meets you there at 09:30.\nTurn on two-step sign-in for email, the calendar, and the project board before lunch.",
+        "rects": [
+          [0.1216, 0.0984, 0.2072, 0.0223],
+          [0.1219, 0.1438, 0.7511, 0.0133],
+          [0.1219, 0.1644, 0.4996, 0.0135],
+          [0.1213, 0.1983, 0.7096, 0.0135],
+          [0.1216, 0.2192, 0.057, 0.0102]
+        ]
+      },
+      {
+        "page": 2,
+        "text": "Lunch on your first day is with your whole team, and the studio pays.",
+        "rects": [[0.1217, 0.2529, 0.6344, 0.0135]]
+      },
+      {
+        "page": 3,
+        "text": "Your first week\nOn Tuesday you meet all teams, because Tuesday is the shared office day.\nOn Wednesday you follow a client call as a listener. On Thursday your team lead explains the project you will join.",
+        "rects": [
+          [0.1216, 0.0984, 0.2313, 0.0171],
+          [0.1219, 0.1436, 0.6719, 0.0135],
+          [0.1219, 0.1775, 0.7348, 0.0135],
+          [0.1219, 0.1984, 0.3046, 0.0134]
+        ]
+      },
+      {
+        "page": 3,
+        "text": "On Friday you have a 30-minute conversation with Dewi Lestari about how the week went.",
+        "rects": [
+          [0.1219, 0.2323, 0.718, 0.0133],
+          [0.1212, 0.2531, 0.1027, 0.0101]
+        ]
+      },
+      {
+        "page": 4,
+        "text": "Your first three months\nYou start on your first project in the second week, together with an experienced colleague.\nYou and your team lead talk every two weeks. After one month you agree on three goals.",
+        "rects": [
+          [0.1216, 0.0984, 0.3549, 0.0171],
+          [0.1213, 0.1436, 0.7305, 0.0135],
+          [0.1219, 0.1646, 0.0912, 0.0132],
+          [0.1213, 0.1983, 0.7512, 0.0135],
+          [0.1216, 0.2192, 0.0514, 0.0133]
+        ]
+      },
+      {
+        "page": 4,
+        "text": "The trial period lasts three months. It ends with a conversation in which both sides decide whether to continue.\nUseful contacts: people questions go to Dewi Lestari, and laptop problems go to help@harbor.test.",
+        "rects": [
+          [0.1213, 0.2531, 0.7569, 0.0132],
+          [0.1219, 0.2738, 0.255, 0.0102],
+          [0.1216, 0.3075, 0.7254, 0.0134],
+          [0.1216, 0.3285, 0.1634, 0.0132]
+        ]
+      }
+    ]
+  },
+  "office-lease-agreement": {
+    "pageCount": 6,
+    "chunks": [
+      {
+        "page": 1,
+        "text": "Parties and premises\nThis lease is made between Quayside Properties (the Landlord) and Harbor Studio (the Tenant).\nThe Landlord lets the second floor of 14 Quay Street to the Tenant for use as a design office. The floor measures 185 square meters and is let without furniture.",
+        "rects": [
+          [0.1222, 0.0986, 0.3144, 0.0218],
+          [0.1213, 0.1436, 0.7507, 0.0135],
+          [0.1225, 0.1644, 0.1157, 0.0128],
+          [0.1213, 0.1983, 0.7058, 0.0135],
+          [0.1219, 0.2191, 0.7324, 0.0134]
+        ]
+      },
+      {
+        "page": 1,
+        "text": "The Tenant may use the shared kitchen, the lift, and two parking spaces. The parking spaces are marked 7 and 8.\nThe Tenant may use the premises every day at any hour. The Landlord may enter only after giving 24 hours’ notice, except in an emergency.",
+        "rects": [
+          [0.1213, 0.2529, 0.7028, 0.0135],
+          [0.1217, 0.2738, 0.3202, 0.0133],
+          [0.1213, 0.3077, 0.7448, 0.0133],
+          [0.1219, 0.3283, 0.5336, 0.0135]
+        ]
+      },
+      {
+        "page": 2,
+        "text": "Term and renewal\nThe lease runs for three years, from 1 March 2026 to 28 February 2029.\nThe Tenant may renew once, for two years, by giving written notice at least 90 days before the end date. The rent for the renewed term is the rent that applies on the end date, increased by 3%.",
+        "rects": [
+          [0.1216, 0.0986, 0.2765, 0.0169],
+          [0.1213, 0.1436, 0.6401, 0.0135],
+          [0.1213, 0.1775, 0.7148, 0.0135],
+          [0.1219, 0.1983, 0.7485, 0.0135],
+          [0.1213, 0.2192, 0.2775, 0.0134]
+        ]
+      },
+      {
+        "page": 2,
+        "text": "If no notice is given, the lease ends on the end date without further action.\nIf the Tenant stays after the end date without a new agreement, the Tenant pays one and a half times the last monthly rent for each month or part of a month.",
+        "rects": [
+          [0.1217, 0.2529, 0.678, 0.0134],
+          [0.1217, 0.2868, 0.7283, 0.0135],
+          [0.1219, 0.3075, 0.7029, 0.0135]
+        ]
+      },
+      {
+        "page": 3,
+        "text": "Rent and deposit\nThe monthly rent is $4,200, payable on the first day of each month. Payment is made by bank transfer.\nThe rent rises by 3% on 1 March each year.",
+        "rects": [
+          [0.1222, 0.0986, 0.2537, 0.0218],
+          [0.1213, 0.1435, 0.717, 0.0136],
+          [0.1217, 0.1644, 0.2118, 0.0135],
+          [0.1213, 0.1984, 0.3911, 0.0134]
+        ]
+      },
+      {
+        "page": 3,
+        "text": "The Tenant pays a deposit equal to two months’ rent. The Landlord returns it within 30 days after the premises are handed back, less the cost of any damage.\nA payment that is more than 10 days late carries a late charge of $75.",
+        "rects": [
+          [0.1213, 0.2322, 0.7031, 0.0134],
+          [0.1212, 0.2529, 0.724, 0.0135],
+          [0.1212, 0.2866, 0.6236, 0.0137]
+        ]
+      },
+      {
+        "page": 3,
+        "text": "Electricity and internet are paid by the Tenant directly to the supplier. Water, waste collection, and cleaning of shared areas are included in the rent.",
+        "rects": [
+          [0.1217, 0.3208, 0.7098, 0.0133],
+          [0.1212, 0.3414, 0.6459, 0.0134]
+        ]
+      },
+      {
+        "page": 4,
+        "text": "Ending the lease early\nThe Tenant may end this lease early, after the first 12 months, by giving 60 days’ written notice.\nAn early termination fee equal to one month’s rent is due on the last day of the lease.",
+        "rects": [
+          [0.1222, 0.0986, 0.334, 0.0221],
+          [0.1213, 0.1436, 0.7327, 0.0135],
+          [0.1212, 0.1646, 0.1338, 0.0102],
+          [0.1212, 0.1983, 0.7171, 0.0135],
+          [0.1216, 0.2192, 0.05, 0.0102]
+        ]
+      },
+      {
+        "page": 4,
+        "text": "The Landlord may end this lease early only if the rent is more than 30 days late. The Landlord must first send a written reminder and allow 14 days to pay.\nIf a fire or flood makes the premises unusable for more than 45 days, either party may end the lease at once, and no fee is due.",
+        "rects": [
+          [0.1213, 0.2529, 0.7263, 0.0135],
+          [0.1213, 0.2737, 0.6774, 0.0135],
+          [0.1217, 0.3075, 0.7426, 0.0135],
+          [0.1217, 0.3283, 0.403, 0.0135]
+        ]
+      },
+      {
+        "page": 5,
+        "text": "Repairs and alterations\nThe Landlord repairs the structure, the roof, and the shared plumbing. The Landlord starts urgent repairs within two working days of being told.",
+        "rects": [
+          [0.1222, 0.0986, 0.3498, 0.0218],
+          [0.1213, 0.1436, 0.6873, 0.0134],
+          [0.1217, 0.1644, 0.6335, 0.0135]
+        ]
+      },
+      {
+        "page": 5,
+        "text": "The Tenant repairs damage caused by its own staff and visitors.\nThe Tenant may not move or remove walls without written consent. Painting, shelves, and carpets do not need consent.",
+        "rects": [
+          [0.1213, 0.1983, 0.5806, 0.0135],
+          [0.1213, 0.2323, 0.7101, 0.0133],
+          [0.1219, 0.2531, 0.3782, 0.0132]
+        ]
+      },
+      {
+        "page": 5,
+        "text": "The Tenant returns the premises clean and in the same condition, apart from normal wear.",
+        "rects": [
+          [0.1213, 0.2868, 0.7056, 0.0133],
+          [0.1217, 0.3077, 0.1215, 0.0102]
+        ]
+      },
+      {
+        "page": 6,
+        "text": "Insurance and signatures\nThe Tenant insures its own contents. The Landlord insures the building.\nThe Tenant may not let the premises to another company without written consent. Consent may not be refused without a good reason.",
+        "rects": [
+          [0.1222, 0.0986, 0.382, 0.0219],
+          [0.1213, 0.1438, 0.66, 0.0132],
+          [0.1213, 0.1776, 0.7555, 0.0134],
+          [0.1219, 0.1983, 0.4672, 0.0135]
+        ]
+      },
+      {
+        "page": 6,
+        "text": "Any change to this lease must be made in writing and signed by both parties.\nSigned on 2 February 2026 by both parties.\nFor the Landlord: Eleanor Voss, Quayside Properties",
+        "rects": [
+          [0.1212, 0.2323, 0.7026, 0.0133],
+          [0.1217, 0.2661, 0.3877, 0.0134],
+          [0.1217, 0.3, 0.4799, 0.0133]
+        ]
+      },
+      {
+        "page": 6,
+        "text": "For the Tenant: Maya Hartono, Harbor Studio",
+        "rects": [[0.1217, 0.3338, 0.4166, 0.0134]]
+      }
+    ]
+  },
+  "q3-financial-report": {
+    "pageCount": 5,
+    "chunks": [
+      {
+        "page": 1,
+        "text": "Results at a glance\nThis report covers July, August, and September 2026. All amounts are in US dollars.\nRevenue for the quarter was $182,000, with repeat clients as the largest group. That is 12% more than in the second quarter, when revenue was $162,500.",
+        "rects": [
+          [0.1222, 0.0986, 0.2765, 0.0219],
+          [0.1213, 0.1438, 0.6872, 0.0133],
+          [0.1219, 0.1646, 0.0674, 0.0102],
+          [0.1217, 0.1981, 0.7571, 0.0136],
+          [0.1217, 0.2189, 0.6261, 0.0135]
+        ]
+      },
+      {
+        "page": 1,
+        "text": "Office costs were $14,900, the same as in the second quarter.\nOperating profit was $27,300, or 15% of revenue.",
+        "rects": [
+          [0.1219, 0.2528, 0.5483, 0.0135],
+          [0.1219, 0.2866, 0.4407, 0.0136]
+        ]
+      },
+      {
+        "page": 2,
+        "text": "Revenue by client group\nRepeat clients brought in $118,300, which is 65% of revenue. New clients brought in $45,500, and one-off workshops $18,200.\nGroup Q2 Q3\nRepeat clients $99,100 $118,300",
+        "rects": [
+          [0.1222, 0.0986, 0.3678, 0.0221],
+          [0.1217, 0.1435, 0.7422, 0.0135],
+          [0.1217, 0.1643, 0.3864, 0.0135],
+          [0.1218, 0.206, 0.6938, 0.012],
+          [0.1217, 0.2362, 0.694, 0.0129]
+        ]
+      },
+      {
+        "page": 2,
+        "text": "New clients $47,200 $45,500\nWorkshops $16,200 $18,200\nTotal $162,500 $182,000\nThe largest client was Lantern Retail Group with $41,000. No single client was more than a quarter of revenue.",
+        "rects": [
+          [0.1217, 0.2674, 0.694, 0.0122],
+          [0.1212, 0.2985, 0.6945, 0.0129],
+          [0.1213, 0.3296, 0.6944, 0.0123],
+          [0.1213, 0.3728, 0.7081, 0.0135],
+          [0.1217, 0.3937, 0.2906, 0.0133]
+        ]
+      },
+      {
+        "page": 3,
+        "text": "Costs\nTotal costs were $154,700.\nCost Q2 Q3\nSalaries $108,400 $112,600\nFreelancers $13,100 $17,800\nOffice $14,900 $14,900\nSoftware and equipment $8,700 $9,400\nTotal $145,100 $154,700",
+        "rects": [
+          [0.1225, 0.0997, 0.0778, 0.0158],
+          [0.1213, 0.1435, 0.2337, 0.0128],
+          [0.1218, 0.1852, 0.6938, 0.0118],
+          [0.1217, 0.2155, 0.694, 0.0122],
+          [0.1217, 0.2466, 0.694, 0.0122],
+          [0.1218, 0.2777, 0.6939, 0.0122],
+          [0.1217, 0.3088, 0.694, 0.0129],
+          [0.1213, 0.3399, 0.6944, 0.0123]
+        ]
+      },
+      {
+        "page": 3,
+        "text": "Freelance costs rose because two projects for Lantern Retail Group ran at the same time in August.",
+        "rects": [
+          [0.1217, 0.3832, 0.7558, 0.0135],
+          [0.1213, 0.4042, 0.1386, 0.0132]
+        ]
+      },
+      {
+        "page": 4,
+        "text": "Cash and invoices\nCash in the bank was $96,400 on 30 September. This covers a little under two months of costs.\nClients owed $58,200 at the end of the quarter. Of this, $9,600 was more than 30 days late, all from one client.",
+        "rects": [
+          [0.1225, 0.0986, 0.2702, 0.0169],
+          [0.1219, 0.1435, 0.6974, 0.0135],
+          [0.1217, 0.1644, 0.1475, 0.0104],
+          [0.1219, 0.1981, 0.7175, 0.0135],
+          [0.1219, 0.2191, 0.2638, 0.0135]
+        ]
+      },
+      {
+        "page": 4,
+        "text": "The average invoice was paid after 34 days, compared with 38 days in the second quarter.",
+        "rects": [
+          [0.1213, 0.2529, 0.7381, 0.0135],
+          [0.1219, 0.2753, 0.0724, 0.0117]
+        ]
+      },
+      {
+        "page": 5,
+        "text": "Outlook\nWe expect revenue between $175,000 and $190,000 in the fourth quarter. Signed work orders already cover $131,000 of this.\nTwo new designers start in October. This adds about $11,000 in salaries each quarter.",
+        "rects": [
+          [0.1225, 0.0986, 0.1196, 0.0169],
+          [0.1212, 0.1435, 0.7267, 0.0135],
+          [0.1212, 0.1643, 0.3903, 0.0136],
+          [0.1213, 0.1981, 0.6968, 0.0136],
+          [0.1219, 0.2206, 0.0724, 0.0118]
+        ]
+      },
+      {
+        "page": 5,
+        "text": "The main risk is that a large travel client has not yet confirmed its project for November, worth $24,000.\nWe plan to keep three months of costs in the bank by the middle of 2027.",
+        "rects": [
+          [0.1213, 0.2529, 0.7039, 0.0135],
+          [0.1217, 0.2736, 0.238, 0.0128],
+          [0.1212, 0.3075, 0.6614, 0.0135]
+        ]
+      }
+    ]
+  },
+  "supplier-invoice-scan": {
+    "pageCount": 1,
+    "chunks": []
+  }
+}

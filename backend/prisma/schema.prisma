@@ -1,0 +1,255 @@
+// ============================================================
+// Skema database DocuMind
+// Multi-tenant: setiap data milik satu Workspace. Tabel di bawah Workspace menyimpan
+// workspaceId sendiri, sehingga setiap query bisa (dan wajib) difilter per workspace.
+// ============================================================
+
+generator client {
+  provider     = "prisma-client"
+  output       = "../src/generated/prisma"
+  moduleFormat = "esm"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+// ---------- Enum ----------
+
+enum WorkspaceRole {
+  OWNER // pemilik: semua akses, termasuk mengatur Owner lain
+  ADMIN // mengelola anggota, undangan, dan semua dokumen
+  MEMBER // membaca semua dokumen dan mengelola unggahannya sendiri
+}
+
+/// Perjalanan sebuah PDF. Tahap unggah dan baca mengisi status ini satu per satu.
+enum DocumentStatus {
+  UPLOADING // berkas sedang dikirim ke penyimpanan
+  READING // teksnya sedang diambil
+  READY // bisa dibuka dan dicari
+  FAILED // tidak bisa dibaca, alasannya di kolom error
+}
+
+// ---------- Akun & workspace ----------
+
+model User {
+  id                String    @id @default(cuid())
+  email             String    @unique
+  name              String
+  passwordHash      String
+  avatarUrl         String?
+  isActive          Boolean   @default(true)
+  passwordChangedAt DateTime?
+  createdAt         DateTime  @default(now())
+  updatedAt         DateTime  @updatedAt
+
+  memberships    Membership[]
+  invitesSent    Invite[]       @relation("InviteSender")
+  documents      Document[]     @relation("DocumentUploader")
+  notifications  Notification[]
+  foldersCreated Folder[]       @relation("FolderCreator")
+  aiConnections  AiConnection[]
+  questions      Question[]
+}
+
+model Workspace {
+  id        String   @id @default(cuid())
+  name      String
+  slug      String   @unique
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  memberships   Membership[]
+  invites       Invite[]
+  folders       Folder[]
+  documents     Document[]
+  chunks        Chunk[]
+  notifications Notification[]
+  aiConnection  AiConnection?
+  questions     Question[]
+  aiUsage       AiUsage[]
+}
+
+/// Kunci Gemini milik satu workspace. Isinya terenkripsi dan tidak pernah dikirim ke browser.
+model AiConnection {
+  workspaceId   String    @id
+  secret        String
+  hint          String // empat huruf terakhir, agar kunci bisa dikenali
+  /// Masalah terakhir saat menyiapkan pencarian makna. Kosong berarti lancar.
+  error         String?
+  errorAt       DateTime?
+  connectedById String?
+  createdAt     DateTime  @default(now())
+
+  workspace   Workspace @relation(fields: [workspaceId], references: [id], onDelete: Cascade)
+  connectedBy User?     @relation(fields: [connectedById], references: [id], onDelete: SetNull)
+}
+
+model Membership {
+  id          String        @id @default(cuid())
+  workspaceId String
+  userId      String
+  role        WorkspaceRole @default(MEMBER)
+  joinedAt    DateTime      @default(now())
+
+  workspace Workspace @relation(fields: [workspaceId], references: [id], onDelete: Cascade)
+  user      User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([workspaceId, userId])
+  @@index([userId])
+}
+
+/// Tautan undangan ke workspace. Satu tautan bisa dipakai beberapa orang sampai
+/// kedaluwarsa atau dicabut. Yang disimpan hanya hash SHA-256 dari token; token asli
+/// hanya ditampilkan sekali saat tautan dibuat, jadi kebocoran database tidak membocorkan tautan aktif.
+model Invite {
+  id          String        @id @default(cuid())
+  workspaceId String
+  role        WorkspaceRole @default(MEMBER)
+  tokenHash   String        @unique
+  invitedById String?
+  expiresAt   DateTime
+  revokedAt   DateTime?
+  useCount    Int           @default(0)
+  createdAt   DateTime      @default(now())
+
+  workspace Workspace @relation(fields: [workspaceId], references: [id], onDelete: Cascade)
+  invitedBy User?     @relation("InviteSender", fields: [invitedById], references: [id], onDelete: SetNull)
+
+  @@index([workspaceId, revokedAt, expiresAt])
+}
+
+// ---------- Dokumen ----------
+
+/// Satu dokumen berada di paling banyak satu folder. Menghapus folder tidak menghapus isinya.
+model Folder {
+  id          String   @id @default(cuid())
+  workspaceId String
+  name        String
+  createdById String?
+  createdAt   DateTime @default(now())
+
+  workspace Workspace  @relation(fields: [workspaceId], references: [id], onDelete: Cascade)
+  createdBy User?      @relation("FolderCreator", fields: [createdById], references: [id], onDelete: SetNull)
+  documents Document[]
+
+  @@unique([workspaceId, name])
+}
+
+model Document {
+  id            String         @id @default(cuid())
+  workspaceId   String
+  folderId      String?
+  name          String
+  /// Label hanya berupa teks, jadi cukup kolom array; tidak perlu tabel sendiri yang harus dibersihkan.
+  tags          String[]       @default([])
+  status        DocumentStatus @default(UPLOADING)
+  error         String? // alasan untuk FAILED
+  sizeBytes     Int
+  pageCount     Int? // baru diketahui setelah berkas dibaca
+  /// Kapan pembacaan terakhir dimulai. Pembacaan yang terlalu lama dianggap terputus dan diulang.
+  readStartedAt DateTime?
+  /// Ringkasan dari Gemini, dibuat saat pertama kali diminta. Bentuknya: DocumentSummary di ask/summary.service.ts.
+  summary       Json?
+  uploadedById  String?
+  createdAt     DateTime       @default(now())
+  updatedAt     DateTime       @updatedAt
+
+  workspace  Workspace @relation(fields: [workspaceId], references: [id], onDelete: Cascade)
+  folder     Folder?   @relation(fields: [folderId], references: [id], onDelete: SetNull)
+  uploadedBy User?     @relation("DocumentUploader", fields: [uploadedById], references: [id], onDelete: SetNull)
+
+  chunks        Chunk[]
+  notifications Notification[]
+  questions     Question[]
+
+  @@index([workspaceId, createdAt])
+  @@index([folderId])
+}
+
+/// Potongan teks dari satu halaman. Inilah yang dicari, dan nanti dikutip.
+model Chunk {
+  id          String                      @id @default(cuid())
+  workspaceId String
+  documentId  String
+  position    Int // urutan di dalam dokumen, mulai dari 0
+  page        Int // nomor halaman, mulai dari 1
+  text        String
+  /// Kotak tiap baris: [kiri, atas, lebar, tinggi] sebagai pecahan ukuran halaman (0 sampai 1).
+  rects       Json
+  /// Arti teks ini sebagai 768 angka dari Gemini. Kosong selama belum dihitung.
+  embedding   Unsupported("vector(768)")?
+
+  workspace Workspace  @relation(fields: [workspaceId], references: [id], onDelete: Cascade)
+  document  Document   @relation(fields: [documentId], references: [id], onDelete: Cascade)
+  citations Citation[]
+
+  @@unique([documentId, position])
+  @@index([workspaceId])
+  // Membuat pencarian ILIKE '%kata%' tetap cepat.
+  @@index([text(ops: raw("gin_trgm_ops"))], type: Gin)
+}
+
+/// Pertanyaan yang sudah terjawab. Hanya penanyanya yang bisa melihatnya.
+model Question {
+  id          String   @id @default(cuid())
+  workspaceId String
+  userId      String
+  documentId  String? // kosong = bertanya ke semua dokumen
+  text        String
+  answer      String // [1], [2], ... menunjuk ke Citation.number
+  /// Hanya diisi di demo online: sesi pengunjung yang bertanya. Kosong = pertanyaan contoh.
+  sessionId   String?
+  createdAt   DateTime @default(now())
+
+  workspace Workspace  @relation(fields: [workspaceId], references: [id], onDelete: Cascade)
+  user      User       @relation(fields: [userId], references: [id], onDelete: Cascade)
+  document  Document?  @relation(fields: [documentId], references: [id], onDelete: Cascade)
+  citations Citation[]
+
+  @@index([workspaceId, createdAt])
+  @@index([userId, workspaceId, documentId, createdAt])
+}
+
+/// Potongan teks yang mendukung sebuah jawaban. Ikut terhapus bersama dokumennya.
+model Citation {
+  questionId String
+  number     Int
+  chunkId    String
+
+  question Question @relation(fields: [questionId], references: [id], onDelete: Cascade)
+  chunk    Chunk    @relation(fields: [chunkId], references: [id], onDelete: Cascade)
+
+  @@id([questionId, number])
+  @@index([chunkId])
+}
+
+/// Kabar untuk pengunggah bahwa dokumennya selesai dibaca. Berhasil atau gagalnya dilihat dari dokumennya.
+model Notification {
+  id          String    @id @default(cuid())
+  workspaceId String
+  userId      String
+  documentId  String
+  readAt      DateTime?
+  createdAt   DateTime  @default(now())
+
+  workspace Workspace @relation(fields: [workspaceId], references: [id], onDelete: Cascade)
+  user      User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+  document  Document  @relation(fields: [documentId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, documentId])
+  @@index([userId, workspaceId, createdAt])
+}
+
+/// Satu baris per permintaan ke AI dalam 24 jam terakhir. Dipisah dari Question, karena riwayat boleh dihapus pengguna.
+model AiUsage {
+  id          String   @id @default(cuid())
+  workspaceId String
+  /// Hanya diisi di demo online: alamat IP pengunjung yang sudah diacak satu arah.
+  visitorId   String?
+  createdAt   DateTime @default(now())
+
+  workspace Workspace @relation(fields: [workspaceId], references: [id], onDelete: Cascade)
+
+  @@index([workspaceId, createdAt])
+}

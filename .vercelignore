@@ -1,0 +1,14 @@
+node_modules
+dist
+dist-e2e
+dist-demo
+e2e
+docs
+reader
+backend/storage
+backend/storage-e2e
+backend/eval-results
+_arsip*
+.env
+.env.*
+!.env.example
