@@ -2,6 +2,8 @@
 
 Tanyakan isi dokumenmu, lalu lihat halaman asal setiap jawabannya.
 
+**[Coba demo online](https://documind-elangabdwl12.vercel.app)**: pilih akun demo di halaman masuk, tanpa perlu mendaftar.
+
 🇬🇧 Versi lengkap dalam bahasa Inggris: [README.md](README.md)
 
 ![Dashboard](docs/screenshots/dashboard.jpg)

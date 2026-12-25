@@ -2,6 +2,8 @@
 
 Ask your documents a question and see the page every answer came from.
 
+**[Try the live demo](https://documind-elangabdwl12.vercel.app)**: pick a demo account on the sign-in page, no sign-up needed.
+
 🇮🇩 Versi Bahasa Indonesia: [README.id.md](README.id.md)
 
 [![CI](https://github.com/elangabdwl12/DocuMind/actions/workflows/ci.yml/badge.svg)](https://github.com/elangabdwl12/DocuMind/actions/workflows/ci.yml)
