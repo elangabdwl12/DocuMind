@@ -19,6 +19,8 @@ test('tanpa AI yang dicari kata persis; setelah Gemini terhubung, makna yang sam
   await loginViaUi(page, 'maya@harbor.test');
   await expectOnDashboard(page, 'Maya', 'Harbor Studio');
   await page.getByRole('link', { name: 'Search', exact: true }).click();
+  // Dashboard punya kotak dengan label yang sama, jadi tunggu halaman Search tampil sebelum mengetik.
+  await expect(page.getByRole('heading', { name: 'Search', level: 1 })).toBeVisible();
   await page.getByLabel('Search inside documents').fill('stop renting');
   await page.getByRole('button', { name: 'Find' }).click();
   await expect(page.getByText('No passage found')).toBeVisible();
